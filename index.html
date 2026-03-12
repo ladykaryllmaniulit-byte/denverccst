@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'segoe UI';
+        }
+        .parent-navbar{
+            background-color: #2c3e50;
+            display: flex;
+            color: white;
+            padding: 10px 50px;
+            justify-content: space-between;
+
+        }
+        .children-navbar{
+           
+        }
+        .nav-link{
+            color: white;
+            text-decoration: none;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+        .parent-header{
+            border: 1px solid green;
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('image/building.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .children-header{
+            border: 1px solid blue;
+            height: 200px;
+            width: 400px;
+        }
+        .grand-children-header{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .button-header{
+            background-color: lightblue;
+            border: 1px solid lightblue;
+            padding: 10px 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="parent-navbar">
+        <div class="children-navbar">
+             picture logo
+        </div>
+        <div  class="children-navbar">
+         <a href="" class="nav-link">Home</a>
+         <a href="" class="nav-link">Lesson</a>
+         <a href="" class="nav-link">About</a>
+        </div>
+    </nav>
+
+     <header class="parent-header">
+        <div class="children-header">
+            <h1 style="text-align: center;"> Welcome to CCST</h1>
+            <p  style="text-align: center;">Learn HTML and CSS through hands-on practice</p>
+            <div class="grand-children-header">
+                <button class="button-header"> Get Started</button>
+
+            </div>
+
+        </div>
+     </header>
+</body>
+</html>
